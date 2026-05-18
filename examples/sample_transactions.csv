@@ -1,0 +1,195 @@
+date,amount,category,description
+2024-07-01,3550.06,Revenue,Customer payment - Beta Co
+2024-07-01,-93.73,Office,Office supplies
+2024-07-01,-103.86,Software,Subscription - Slack
+2024-07-01,-453.15,Travel,Travel expenses
+2024-07-01,-2970.88,Rent,Office rent
+2024-07-02,-1708.73,Marketing,Card spend - Marketing ads
+2024-07-03,3193.43,Revenue,Customer payment - Beta Co
+2024-07-04,-96.56,Office,Office supplies
+2024-07-04,-841.85,Marketing,Card spend - Marketing ads
+2024-07-06,6138.37,Revenue,Customer payment - Acme Ltd
+2024-07-06,-81.55,Software,Subscription - Notion
+2024-07-08,-93.16,Software,Subscription - Slack
+2024-07-09,-166.49,Software,Subscription - Slack
+2024-07-12,9296.62,Revenue,Customer payment - Gamma Inc
+2024-07-12,189.36,Refund,Refund - cancelled service
+2024-07-12,-225.6,Office,Office supplies
+2024-07-13,4521.2,Revenue,Customer payment - Beta Co
+2024-07-15,-399.12,Software,AWS hosting
+2024-07-17,6293.15,Revenue,Customer payment - Acme Ltd
+2024-07-17,-441.57,Travel,Travel expenses
+2024-07-18,6345.84,Revenue,Customer payment - Acme Ltd
+2024-07-20,-394.46,Software,Stripe processing fees
+2024-07-21,-1376.27,Marketing,Card spend - Marketing ads
+2024-07-22,5557.47,Revenue,Customer payment - Acme Ltd
+2024-07-24,3916.57,Revenue,Customer payment - Beta Co
+2024-07-25,-213.42,Office,Office supplies
+2024-07-26,3230.86,Revenue,Customer payment - Beta Co
+2024-07-27,-662.67,Travel,Travel expenses
+2024-07-28,8300.98,Revenue,Customer payment - Gamma Inc
+2024-07-30,-123.66,Software,Subscription - Notion
+2024-07-31,-4293.41,Tax,VAT payment - HMRC
+2024-07-31,-10125.99,Payroll,Payroll - July 2024
+2024-08-01,-789.69,Marketing,Card spend - Marketing ads
+2024-08-01,-3068.54,Rent,Office rent
+2024-08-02,-1955.6,Marketing,Card spend - Marketing ads
+2024-08-03,-191.07,Software,Subscription - Slack
+2024-08-04,-1496.36,Marketing,Card spend - Marketing ads
+2024-08-05,-1130.67,Marketing,Card spend - Marketing ads
+2024-08-06,9147.65,Revenue,Customer payment - Gamma Inc
+2024-08-08,8979.37,Revenue,Customer payment - Gamma Inc
+2024-08-08,-1121.66,Marketing,Card spend - Marketing ads
+2024-08-09,11003.86,Revenue,Customer payment - Gamma Inc
+2024-08-14,-1027.64,Marketing,Card spend - Marketing ads
+2024-08-15,-401.68,Travel,Travel expenses
+2024-08-15,-457.16,Software,AWS hosting
+2024-08-16,9576.08,Revenue,Customer payment - Gamma Inc
+2024-08-16,4244.51,Revenue,Customer payment - Beta Co
+2024-08-16,292.82,Interest,Interest income
+2024-08-16,-427.46,Travel,Travel expenses
+2024-08-16,-1192.55,Marketing,Card spend - Marketing ads
+2024-08-17,-1309.13,Marketing,Card spend - Marketing ads
+2024-08-18,145.71,Interest,Interest income
+2024-08-18,-1504.19,Marketing,Card spend - Marketing ads
+2024-08-19,6821.74,Revenue,Customer payment - Acme Ltd
+2024-08-19,-538.52,Marketing,Card spend - Marketing ads
+2024-08-20,4381.23,Revenue,Customer payment - Beta Co
+2024-08-20,-263.75,Software,Stripe processing fees
+2024-08-24,7552.86,Revenue,Customer payment - Acme Ltd
+2024-08-24,-144.81,Software,Subscription - Notion
+2024-08-27,5577.75,Revenue,Customer payment - Acme Ltd
+2024-08-27,4071.73,Revenue,Customer payment - Beta Co
+2024-08-28,5582.35,Revenue,Customer payment - Acme Ltd
+2024-08-28,130.12,Refund,Refund - cancelled service
+2024-08-29,-577.07,Marketing,Card spend - Marketing ads
+2024-08-30,6888.34,Revenue,Customer payment - Acme Ltd
+2024-08-30,3298.4,Revenue,Customer payment - Beta Co
+2024-08-30,-1646.67,Marketing,Card spend - Marketing ads
+2024-08-31,-10441.59,Payroll,Payroll - August 2024
+2024-09-01,-1175.76,Marketing,Card spend - Marketing ads
+2024-09-01,-2859.69,Rent,Office rent
+2024-09-04,-559.79,Marketing,Card spend - Marketing ads
+2024-09-05,-201.25,Office,Office supplies
+2024-09-06,-1021.94,Marketing,Card spend - Marketing ads
+2024-09-08,-1042.67,Marketing,Card spend - Marketing ads
+2024-09-10,4984.51,Revenue,Customer payment - Beta Co
+2024-09-13,6615.74,Revenue,Customer payment - Acme Ltd
+2024-09-14,4489.41,Revenue,Customer payment - Beta Co
+2024-09-14,-140.27,Software,Subscription - Slack
+2024-09-15,-375.29,Software,AWS hosting
+2024-09-17,60.26,Refund,Refund - cancelled service
+2024-09-18,-1694.22,Marketing,Card spend - Marketing ads
+2024-09-20,11218.53,Revenue,Customer payment - Gamma Inc
+2024-09-20,-350.88,Software,Stripe processing fees
+2024-09-20,-1162.59,Marketing,Card spend - Marketing ads
+2024-09-22,-563.84,Travel,Travel expenses
+2024-09-24,-377.07,Travel,Travel expenses
+2024-09-26,4925.79,Revenue,Customer payment - Beta Co
+2024-09-27,4073.14,Revenue,Customer payment - Beta Co
+2024-09-28,7652.7,Revenue,Customer payment - Acme Ltd
+2024-09-29,-1180.47,Marketing,Card spend - Marketing ads
+2024-09-30,-124.11,Office,Office supplies
+2024-09-30,-9916.32,Payroll,Payroll - September 2024
+2024-10-01,4371.36,Revenue,Customer payment - Beta Co
+2024-10-01,-3139.74,Rent,Office rent
+2024-10-02,168.02,Refund,Refund - cancelled service
+2024-10-02,-659.09,Travel,Travel expenses
+2024-10-02,-1346.87,Marketing,Card spend - Marketing ads
+2024-10-03,11433.62,Revenue,Customer payment - Gamma Inc
+2024-10-03,4801.06,Revenue,Customer payment - Beta Co
+2024-10-03,-51.49,Software,Subscription - Notion
+2024-10-05,11132.91,Revenue,Customer payment - Gamma Inc
+2024-10-05,6511.52,Revenue,Customer payment - Acme Ltd
+2024-10-05,-145.8,Office,Office supplies
+2024-10-06,8323.16,Revenue,Customer payment - Gamma Inc
+2024-10-08,-1140.15,Marketing,Card spend - Marketing ads
+2024-10-09,7495.32,Revenue,Customer payment - Acme Ltd
+2024-10-09,3193.13,Revenue,Customer payment - Beta Co
+2024-10-11,4690.75,Revenue,Customer payment - Beta Co
+2024-10-12,4858.17,Revenue,Customer payment - Beta Co
+2024-10-12,-136.99,Software,Subscription - Notion
+2024-10-13,10984.45,Revenue,Customer payment - Gamma Inc
+2024-10-13,4266.34,Revenue,Customer payment - Beta Co
+2024-10-14,5157.83,Revenue,Customer payment - Acme Ltd
+2024-10-15,6289.74,Revenue,Customer payment - Acme Ltd
+2024-10-15,-110.28,Office,Office supplies
+2024-10-15,-360.15,Software,AWS hosting
+2024-10-15,-1092.9,Marketing,Card spend - Marketing ads
+2024-10-16,10988.06,Revenue,Customer payment - Gamma Inc
+2024-10-17,3037.48,Revenue,Customer payment - Beta Co
+2024-10-17,-118.97,Software,Subscription - Slack
+2024-10-19,-1264.93,Marketing,Card spend - Marketing ads
+2024-10-20,-341.52,Software,Stripe processing fees
+2024-10-22,6326.62,Revenue,Customer payment - Acme Ltd
+2024-10-22,-216.34,Office,Office supplies
+2024-10-26,8378.02,Revenue,Customer payment - Gamma Inc
+2024-10-27,3699.64,Revenue,Customer payment - Beta Co
+2024-10-29,5642.58,Revenue,Customer payment - Acme Ltd
+2024-10-29,-1766.64,Marketing,Card spend - Marketing ads
+2024-10-30,6010.29,Revenue,Customer payment - Acme Ltd
+2024-10-31,-4844.45,Tax,VAT payment - HMRC
+2024-10-31,-9973.52,Payroll,Payroll - October 2024
+2024-11-01,-3165.9,Rent,Office rent
+2024-11-04,5159.77,Revenue,Customer payment - Acme Ltd
+2024-11-04,-1896.24,Marketing,Card spend - Marketing ads
+2024-11-05,-247.54,Travel,Travel expenses
+2024-11-06,-1129.74,Marketing,Card spend - Marketing ads
+2024-11-07,4030.75,Revenue,Customer payment - Beta Co
+2024-11-08,4052.12,Revenue,Customer payment - Beta Co
+2024-11-09,7365.56,Revenue,Customer payment - Acme Ltd
+2024-11-09,-159.2,Office,Office supplies
+2024-11-10,-69.95,Software,Subscription - Notion
+2024-11-10,-192.0,Software,Subscription - Slack
+2024-11-10,-1664.29,Marketing,Card spend - Marketing ads
+2024-11-11,-1035.46,Marketing,Card spend - Marketing ads
+2024-11-13,10409.81,Revenue,Customer payment - Gamma Inc
+2024-11-13,-596.55,Travel,Travel expenses
+2024-11-14,11480.15,Revenue,Customer payment - Gamma Inc
+2024-11-15,-63.45,Office,Office supplies
+2024-11-15,-412.48,Software,AWS hosting
+2024-11-20,-393.56,Software,Stripe processing fees
+2024-11-20,-532.41,Travel,Travel expenses
+2024-11-20,-1685.56,Marketing,Card spend - Marketing ads
+2024-11-21,3618.58,Revenue,Customer payment - Beta Co
+2024-11-21,-244.48,Office,Office supplies
+2024-11-22,-1949.4,Marketing,Card spend - Marketing ads
+2024-11-23,5493.97,Revenue,Customer payment - Acme Ltd
+2024-11-24,5908.47,Revenue,Customer payment - Acme Ltd
+2024-11-24,-1488.1,Marketing,Card spend - Marketing ads
+2024-11-25,3090.92,Revenue,Customer payment - Beta Co
+2024-11-26,-235.95,Travel,Travel expenses
+2024-11-29,-144.52,Software,Subscription - Notion
+2024-11-30,-10305.78,Payroll,Payroll - November 2024
+2024-12-01,-2853.64,Rent,Office rent
+2024-12-02,-1962.62,Marketing,Card spend - Marketing ads
+2024-12-03,141.11,Interest,Interest income
+2024-12-05,-136.95,Software,Subscription - Slack
+2024-12-07,7042.18,Revenue,Customer payment - Acme Ltd
+2024-12-07,4896.41,Revenue,Customer payment - Beta Co
+2024-12-07,97.05,Refund,Refund - cancelled service
+2024-12-08,3276.16,Revenue,Customer payment - Beta Co
+2024-12-11,7029.87,Revenue,Customer payment - Acme Ltd
+2024-12-13,-146.04,Software,Subscription - Slack
+2024-12-14,-1945.87,Marketing,Card spend - Marketing ads
+2024-12-15,-348.57,Software,AWS hosting
+2024-12-15,-1823.37,Marketing,Card spend - Marketing ads
+2024-12-16,-1351.94,Marketing,Card spend - Marketing ads
+2024-12-17,-668.97,Marketing,Card spend - Marketing ads
+2024-12-20,4307.37,Revenue,Customer payment - Beta Co
+2024-12-20,-240.67,Software,Stripe processing fees
+2024-12-21,4832.26,Revenue,Customer payment - Beta Co
+2024-12-21,-729.78,Marketing,Card spend - Marketing ads
+2024-12-23,6692.51,Revenue,Customer payment - Acme Ltd
+2024-12-23,4095.3,Revenue,Customer payment - Beta Co
+2024-12-24,6531.13,Revenue,Customer payment - Acme Ltd
+2024-12-24,-1193.57,Marketing,Card spend - Marketing ads
+2024-12-25,9378.12,Revenue,Customer payment - Gamma Inc
+2024-12-25,-131.77,Office,Office supplies
+2024-12-25,-760.27,Travel,Travel expenses
+2024-12-27,-52.27,Software,Subscription - Notion
+2024-12-29,161.82,Interest,Interest income
+2024-12-29,-124.05,Software,Subscription - Notion
+2024-12-29,-550.36,Marketing,Card spend - Marketing ads
+2024-12-31,-239.7,Office,Office supplies
+2024-12-31,-10057.29,Payroll,Payroll - December 2024
